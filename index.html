@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator project</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="calculator">
+<div class="display">
+    <input type="text" id="displayBox" placeholder="0" readonly>
+</div>
+<div class="row">
+    <button type="button" class="fxn" onclick="
+        countNum =  '';
+        document.querySelector('#displayBox').value = countNum; ">AC</button>
+
+
+    <button type="button" class="fxn" onclick="
+        countNum = countNum * '0';
+        document.querySelector('#displayBox').value = countNum; ">DEL</button>
+
+    <button type="button" class="fxn" onclick="
+        countNum = countNum + '%';
+        document.querySelector('#displayBox').value = countNum; ">%</button>
+
+
+    <button type="button" class="fxn" onclick="
+        countNum = countNum + '/';
+        document.querySelector('#displayBox').value = countNum; ">/</button>
+</div>
+
+<div class="row">
+    <button type="button" onclick="
+        countNum = countNum + '7';
+        document.querySelector('#displayBox').value = countNum; ">7</button>
+
+
+
+    <button type="button" onclick="
+        countNum = countNum + '8';
+        document.querySelector('#displayBox').value = countNum; ">8</button>
+
+
+    <button type="button" onclick="
+        countNum = countNum + '9';
+        document.querySelector('#displayBox').value = countNum; ">9</button>
+
+
+    <button type="button" class="fxn" onclick="
+        countNum = countNum + '*';
+        document.querySelector('#displayBox').value = countNum; ">*</button>
+</div>
+
+<div class="row">
+    <button type="button" onclick="
+        countNum = countNum + '4';
+        document.querySelector('#displayBox').value = countNum; ">4</button>
+
+
+    <button type="button". onclick="
+        countNum = countNum + '5';
+        document.querySelector('#displayBox').value = countNum; ">5</button>
+
+
+    <button type="button" onclick="
+        countNum = countNum + '6';
+        document.querySelector('#displayBox').value = countNum; ">6</button>
+
+    <button type="button" class="fxn" onclick="
+        countNum = countNum + '+';
+        document.querySelector('#displayBox').value = countNum; ">+</button>
+</div>
+
+<div class="row">
+    <button type="button" onclick="
+        countNum = countNum + '1';
+        document.querySelector('#displayBox').value = countNum; ">1</button>
+
+
+    <button type="button" onclick="
+        countNum = countNum + '2';
+        document.querySelector('#displayBox').value = countNum; ">2</button>
+
+
+    <button type="button" onclick="
+        countNum = countNum + '3';
+        document.querySelector('#displayBox').value = countNum; ">3</button>
+
+
+    <button type="button" class="fxn" onclick="
+        countNum = countNum + '-';
+        document.querySelector('#displayBox').value = countNum; ">-</button>
+</div>
+
+<div class="row">
+    <button type="button" id="plusMinus" onclick="
+        countNum = countNum + '&#xB1';
+        document.querySelector('#displayBox').value = countNum; ">&#xB1;</button>
+
+
+    <button type="button" onclick="
+        countNum = countNum + '0';
+        document.querySelector('#displayBox').value = countNum; ">0</button>
+
+
+    <button type="button" onclick="
+        countNum = countNum + '.';
+        document.querySelector('#displayBox').value = countNum; ">.</button>
+
+
+    <button type="button" id="eqTo" onclick="
+        countNum = eval(countNum);
+        document.querySelector('#displayBox').value = countNum; ">=</button>
+</div>
+
+
+    </div>
+    <script>
+        let countNum = '';
+        document.querySelector('row').value = countNum;
+    </script>
+</body>
+</html>
